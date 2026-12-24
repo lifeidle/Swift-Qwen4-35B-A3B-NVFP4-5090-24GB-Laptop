@@ -1,0 +1,56 @@
+{
+  "models_reasoning": {
+    "supported_efforts": [
+      "max",
+      "xhigh",
+      "high",
+      "medium",
+      "low",
+      "none"
+    ]
+  },
+  "probes": [
+    {
+      "effort": "(unset -> default)",
+      "prompt_n": 58,
+      "predicted_n": 1356,
+      "predicted_s": 0
+    },
+    {
+      "effort": "none",
+      "prompt_n": 59,
+      "predicted_n": 522,
+      "predicted_s": 0
+    },
+    {
+      "effort": "low",
+      "prompt_n": 58,
+      "predicted_n": 768,
+      "predicted_s": 0
+    },
+    {
+      "effort": "medium",
+      "prompt_n": 4,
+      "predicted_n": 829,
+      "predicted_s": 0
+    },
+    {
+      "effort": "high",
+      "prompt_n": 1,
+      "predicted_n": 1055,
+      "predicted_s": 0
+    },
+    {
+      "effort": "xhigh",
+      "prompt_n": 59,
+      "predicted_n": 908,
+      "predicted_s": 0
+    },
+    {
+      "effort": "max",
+      "prompt_n": 4,
+      "predicted_n": 841,
+      "predicted_s": 0
+    }
+  ]
+}
