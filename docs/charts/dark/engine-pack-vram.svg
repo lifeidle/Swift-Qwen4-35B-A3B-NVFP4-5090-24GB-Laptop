@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-label="Model packs and VRAM footprint — what each engine actually loaded"><rect width="900" height="460" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Model packs and VRAM footprint — what each engine actually loaded</text>
+<text x="316" y="72" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">on disk</text>
+<text x="590" y="72" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">peak VRAM</text>
+<text x="810" y="72" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">utilisation</text>
+<rect x="28" y="86" width="820" height="58" rx="8" fill="#21262d"/>
+<rect x="28" y="86" width="7" height="58" rx="3" fill="#58a6ff"/>
+<text x="48" y="113" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#58a6ff" text-anchor="start">llama.cpp · UD-IQ4_XS</text>
+<text x="48" y="132" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">GGUF / pack + PLE placement differ by engine</text>
+<text x="490" y="122" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="end">32.0 GB</text>
+<text x="750" y="122" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="end">20,960 MiB</text>
+<text x="840" y="122" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">85.7%</text>
+<rect x="28" y="164" width="820" height="58" rx="8" fill="#21262d"/>
+<rect x="28" y="164" width="7" height="58" rx="3" fill="#3fb950"/>
+<text x="48" y="191" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#3fb950" text-anchor="start">Strata · UD-IQ4_XS</text>
+<text x="48" y="210" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">GGUF / pack + PLE placement differ by engine</text>
+<text x="490" y="200" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="end">32.0 GB</text>
+<text x="750" y="200" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="end">21,990–22,024 MiB</text>
+<text x="840" y="200" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">89.9–90.0%</text>
+<rect x="28" y="242" width="820" height="58" rx="8" fill="#21262d"/>
+<rect x="28" y="242" width="7" height="58" rx="3" fill="#d29922"/>
+<text x="48" y="269" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#d29922" text-anchor="start">Basalt · NVFP4</text>
+<text x="48" y="288" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">GGUF / pack + PLE placement differ by engine</text>
+<text x="490" y="278" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="end">34.4 GB</text>
+<text x="750" y="278" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="end">21,254–22,214 MiB</text>
+<text x="840" y="278" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">88.4–90.8%</text>
+<rect x="28" y="320" width="820" height="58" rx="8" fill="#21262d"/>
+<rect x="28" y="320" width="7" height="58" rx="3" fill="#bc8cff"/>
+<text x="48" y="347" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#bc8cff" text-anchor="start">Magnitude · NVFP4</text>
+<text x="48" y="366" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">GGUF / pack + PLE placement differ by engine</text>
+<text x="490" y="356" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#e6edf3" text-anchor="end">44.8 GB</text>
+<text x="750" y="356" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="end">22,164–22,290 MiB</text>
+<text x="840" y="356" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="end">90.6–91.1%</text>
+<text x="28" y="434" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">All four fit 24GB, but Basalt/Magnitude require a different quant pack; Strata keeps the original UD-IQ4_XS GGUF.</text>
+</svg>
