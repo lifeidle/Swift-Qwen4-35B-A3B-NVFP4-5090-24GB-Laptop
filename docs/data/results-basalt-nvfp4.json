@@ -1,0 +1,177 @@
+{
+  "server": "http://127.0.0.1:8080",
+  "engine": "Basalt 0.7.2 / NVFP4 / DFlash2 / PLE RAM",
+  "model": "Qwen4-35B-A3B UD-IQ4_XS",
+  "scenarios": {
+    "short_cold": {
+      "wall_s": 0.65,
+      "prompt_tokens": 38,
+      "cached_tokens": 34,
+      "completion_tokens": 88,
+      "prompt_tps": 15.1,
+      "decode_tps": 261.4,
+      "draft_n": 94,
+      "draft_accepted": 52,
+      "answer": "我是千问，由阿里巴巴集团自主研发的大语言模型。我可以帮你回答问题、创作文字、表达观点、撰写代码，还能.logical思考并解答各类问题。\n\n1+1 等于 2。"
+    },
+    "short_warm": {
+      "wall_s": 0.29,
+      "prompt_tokens": 30,
+      "cached_tokens": 0,
+      "completion_tokens": 31,
+      "prompt_tps": 364.5,
+      "decode_tps": 181.6,
+      "draft_n": 37,
+      "draft_accepted": 13,
+      "answer": "夏日的蝉鸣，藏在浓密的树荫里，一声声都是滚烫的阳光。"
+    },
+    "prompt_2k": {
+      "wall_s": 0.38,
+      "prompt_tokens": 2074,
+      "cached_tokens": 0,
+      "completion_tokens": 31,
+      "prompt_tps": 8549.1,
+      "decode_tps": 311.9,
+      "draft_n": 33,
+      "draft_accepted": 22,
+      "answer": "Based on the text provided, here is the brief answer:\n\n- **Prompt Processing:** Bandwidth bound\n- **Decoding:** Latency bound"
+    },
+    "prompt_8k": {
+      "wall_s": 1.09,
+      "prompt_tokens": 8222,
+      "cached_tokens": 0,
+      "completion_tokens": 106,
+      "prompt_tps": 15705.8,
+      "decode_tps": 205.8,
+      "draft_n": 94,
+      "draft_accepted": 49,
+      "answer": "**Prompt processing:** Bandwidth-bound — loading quantized MoE weights from memory is the main bottleneck.\n\n**Decoding:** Latency-bound — the sequential, token-by-token nature of g"
+    },
+    "prompt_16k": {
+      "wall_s": 1.17,
+      "prompt_tokens": 16438,
+      "cached_tokens": 0,
+      "completion_tokens": 31,
+      "prompt_tps": 15736.2,
+      "decode_tps": 349.5,
+      "draft_n": 25,
+      "draft_accepted": 24,
+      "answer": "Based on the text provided:\n\n- **Prompt processing** is **bandwidth bound**.\n- **Decoding** is **latency bound**."
+    },
+    "prompt_29k": {
+      "wall_s": 2.09,
+      "prompt_tokens": 30059,
+      "cached_tokens": 0,
+      "completion_tokens": 33,
+      "prompt_tps": 15661.4,
+      "decode_tps": 262.7,
+      "draft_n": 31,
+      "draft_accepted": 24,
+      "answer": "Based on the provided text, the bottlenecks are:\n\n*   **Prompt processing:** Bandwidth bound\n*   **Decoding:** Latency bound"
+    },
+    "reasoning_off": {
+      "wall_s": 1.45,
+      "prompt_tokens": 46,
+      "cached_tokens": 0,
+      "completion_tokens": 456,
+      "prompt_tps": 578.6,
+      "decode_tps": 344.0,
+      "draft_n": 486,
+      "draft_accepted": 334,
+      "answer": "```python\ndef judge_prime(n: int) -> bool:\n    \"\"\"判断 n 是否为质数\"\"\"\n    if n < 2:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    fo"
+    },
+    "reasoning_low": {
+      "wall_s": 1.39,
+      "prompt_tokens": 45,
+      "cached_tokens": 0,
+      "completion_tokens": 399,
+      "prompt_tps": 694.4,
+      "decode_tps": 304.2,
+      "draft_n": 142,
+      "draft_accepted": 109,
+      "answer": "```python\ndef judge_prime(n):\n    \"\"\"判断 n 是否为质数\"\"\"\n    if n < 2:\n        return False\n    if n == 2 or n == 3:\n        return True\n    if n % 2 == 0:\n        return False\n    i = 3"
+    },
+    "reasoning_high": {
+      "wall_s": 1.9,
+      "prompt_tokens": 45,
+      "cached_tokens": 0,
+      "completion_tokens": 604,
+      "prompt_tps": 679.8,
+      "decode_tps": 335.5,
+      "draft_n": 118,
+      "draft_accepted": 61,
+      "answer": "```python\ndef judge_prime(n):\n    \"\"\"判断 n 是否为质数\"\"\"\n    if n < 2:\n        return False\n    if n < 4:                 # 2, 3\n        return True\n    if n % 2 == 0:\n        return Fal"
+    },
+    "concurrency_1": {
+      "wall_s": 1.04,
+      "requests": 1,
+      "total_completion_tokens": 169,
+      "aggregate_decode_tps": 163.2,
+      "per_request_decode_tps": [
+        182.7
+      ]
+    },
+    "concurrency_2": {
+      "wall_s": 1.22,
+      "requests": 2,
+      "total_completion_tokens": 297,
+      "aggregate_decode_tps": 244.3,
+      "per_request_decode_tps": [
+        142.4,
+        138.5
+      ]
+    },
+    "concurrency_4": {
+      "wall_s": 1.9,
+      "requests": 4,
+      "total_completion_tokens": 620,
+      "aggregate_decode_tps": 325.7,
+      "per_request_decode_tps": [
+        101.8,
+        113.7,
+        106.2,
+        110.2
+      ]
+    }
+  },
+  "vram_after_short": {
+    "used_mib": 21486,
+    "total_mib": 24463,
+    "used_pct": 87.8
+  },
+  "vram_after_prompt_2k": {
+    "used_mib": 21614,
+    "total_mib": 24463,
+    "used_pct": 88.4
+  },
+  "vram_after_prompt_8k": {
+    "used_mib": 21708,
+    "total_mib": 24463,
+    "used_pct": 88.7
+  },
+  "vram_after_prompt_16k": {
+    "used_mib": 21884,
+    "total_mib": 24463,
+    "used_pct": 89.5
+  },
+  "vram_after_prompt_29k": {
+    "used_mib": 22214,
+    "total_mib": 24463,
+    "used_pct": 90.8
+  },
+  "vram_after_concurrency_1": {
+    "used_mib": 21614,
+    "total_mib": 24463,
+    "used_pct": 88.4
+  },
+  "vram_after_concurrency_2": {
+    "used_mib": 21614,
+    "total_mib": 24463,
+    "used_pct": 88.4
+  },
+  "vram_after_concurrency_4": {
+    "used_mib": 21616,
+    "total_mib": 24463,
+    "used_pct": 88.4
+  }
+}
