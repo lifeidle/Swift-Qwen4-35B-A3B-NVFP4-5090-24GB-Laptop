@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-12-10T23:43:02.402868+00:00",
+  "scope": {
+    "node": "local RTX 5090 Laptop",
+    "service_started_utc": "2026-12-10T08:12:01+00:00",
+    "uptime_s": 55861,
+    "remote": "unavailable during report generation"
+  },
+  "counts": {
+    "request_lines": 708,
+    "done_lines": 697,
+    "prometheus_finished": {}
+  },
+  "input": {
+    "total_tokens": 91890868,
+    "new_tokens": 13723674,
+    "cached_tokens": 78167194,
+    "cache_hit_pct": 85.07,
+    "percentiles": {
+      "p10": 45187.8,
+      "p25": 79992.0,
+      "p50": 137757.5,
+      "p75": 179212.0,
+      "p90": 201271.9,
+      "p95": 209545.1,
+      "p99": 231285.1,
+      "min": 29,
+      "max": 237904,
+      "mean": 129789.4
+    },
+    "buckets": [
+      {
+        "range": "0–128",
+        "count": 27,
+        "pct": 3.8
+      },
+      {
+        "range": "128–512",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "512–2,048",
+        "count": 4,
+        "pct": 0.6
+      },
+      {
+        "range": "2,048–8,192",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "8,192–32,768",
+        "count": 12,
+        "pct": 1.7
+      },
+      {
+        "range": "32,768–65,536",
+        "count": 87,
+        "pct": 12.3
+      },
+      {
+        "range": "65,536–131,072",
+        "count": 196,
+        "pct": 27.7
+      },
+      {
+        "range": "131,072–262,144",
+        "count": 382,
+        "pct": 54.0
+      },
+      {
+        "range": "262,144–524,288",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "≥524,288",
+        "count": 0,
+        "pct": 0.0
+      }
+    ]
+  },
+  "output": {
+    "total_tokens": 875657,
+    "percentiles": {
+      "p10": 109.6,
+      "p25": 218.0,
+      "p50": 612.0,
+      "p75": 1090.0,
+      "p90": 3198.4,
+      "p95": 5138.4,
+      "p99": 12048.0,
+      "min": 2,
+      "max": 29867,
+      "mean": 1256.3
+    },
+    "buckets": [
+      {
+        "range": "0–128",
+        "count": 83,
+        "pct": 11.9
+      },
+      {
+        "range": "128–512",
+        "count": 240,
+        "pct": 34.4
+      },
+      {
+        "range": "512–2,048",
+        "count": 279,
+        "pct": 40.0
+      },
+      {
+        "range": "2,048–8,192",
+        "count": 82,
+        "pct": 11.8
+      },
+      {
+        "range": "8,192–32,768",
+        "count": 13,
+        "pct": 1.9
+      },
+      {
+        "range": "32,768–65,536",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "65,536–131,072",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "131,072–262,144",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "262,144–524,288",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "range": "≥524,288",
+        "count": 0,
+        "pct": 0.0
+      }
+    ],
+    "finish_reasons": {
+      "length": 4,
+      "stop": 693
+    }
+  },
+  "prometheus_totals": {
+    "since": 1796890321,
+    "requests": 710,
+    "prompt": 91469237,
+    "reused": 77745747,
+    "written": 875747,
+    "prompt_ms": 1190697.2000000007,
+    "decode_ms": 3858836.199999998,
+    "cost_input_per_million": 0,
+    "cost_output_per_million": 0,
+    "cost_cache_write_per_million": 0,
+    "cost_cache_hit_per_million": 0,
+    "cost_usd": 0.0
+  },
+  "note": "Output tokens include thinking tokens; request-lines log has no per-request wall-clock timestamp."
+}
