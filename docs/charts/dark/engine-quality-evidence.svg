@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-label="Quality evidence — different suites, do not compare percentages directly"><rect width="900" height="520" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Quality evidence — different suites, do not compare percentages directly</text>
+<rect x="28" y="86" width="264" height="330" rx="10" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<rect x="28" y="86" width="264" height="44" rx="10" fill="#3fb950"/>
+<rect x="28" y="114" width="264" height="16" rx="0" fill="#3fb950"/>
+<text x="160" y="115" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">UD-IQ4_XS</text>
+<text x="46" y="164" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Unsloth 300-question eval: 95.2%</text>
+<text x="46" y="212" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">BF16 reference: 95.3%</text>
+<text x="46" y="260" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">KLD 0.0532 · Top-1 91.83%</text>
+<text x="46" y="308" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Best 24GB GGUF balance</text>
+<rect x="318" y="86" width="264" height="330" rx="10" fill="#0d1117" stroke="#d29922" stroke-width="2"/>
+<rect x="318" y="86" width="264" height="44" rx="10" fill="#d29922"/>
+<rect x="318" y="114" width="264" height="16" rx="0" fill="#d29922"/>
+<text x="450" y="115" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Basalt NVFP4</text>
+<text x="336" y="164" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">vs vLLM BF16, 417 conversations</text>
+<text x="336" y="212" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">KLD 0.0711 · Top-1 93.67%</text>
+<text x="336" y="260" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Code 97.62% · reasoning 97.79%</text>
+<text x="336" y="308" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Chat / multilingual ≈91%</text>
+<rect x="608" y="86" width="264" height="330" rx="10" fill="#0d1117" stroke="#bc8cff" stroke-width="2"/>
+<rect x="608" y="86" width="264" height="44" rx="10" fill="#bc8cff"/>
+<rect x="608" y="114" width="264" height="16" rx="0" fill="#bc8cff"/>
+<text x="740" y="115" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Magnitude NVFP4</text>
+<text x="626" y="164" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">RadixArk upstream task scores</text>
+<text x="626" y="212" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">GSM8K 98.5% vs BF16 99.0%</text>
+<text x="626" y="260" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">AIME 2025 88.33% = BF16</text>
+<text x="626" y="308" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">No same-suite KLD published</text>
+<rect x="28" y="446" width="844" height="44" rx="8" fill="#302410" stroke="#d29922" stroke-width="1"/>
+<text x="450" y="474" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#d29922" text-anchor="middle">Rule of thumb: NVFP4 packs are faster; UD-IQ4_XS remains the safest quality/size default on 24GB.</text>
+</svg>
