@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="DFlash2 spec sweep at 1 / 4 / 8 concurrent requests"><rect width="900" height="470" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">DFlash2 spec sweep at 1 / 4 / 8 concurrent requests</text>
+<line x1="105" y1="375.0" x2="860" y2="375.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="379.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">0</text>
+<line x1="105" y1="318.4" x2="860" y2="318.4" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="322.4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">180</text>
+<line x1="105" y1="261.8" x2="860" y2="261.8" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="265.8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">360</text>
+<line x1="105" y1="205.20000000000002" x2="860" y2="205.20000000000002" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="209.20000000000002" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">540</text>
+<line x1="105" y1="148.6" x2="860" y2="148.6" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="152.6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">720</text>
+<line x1="105" y1="92.0" x2="860" y2="92.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="96.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">900</text>
+<text x="26" y="233.5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">aggregate tok/s</text>
+<rect x="130.0" y="322.43243555555557" width="5.962962962962962" height="52.567564444444436" rx="4" fill="#58a6ff"/>
+<text x="132.98148148148147" y="315.43243555555557" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">167</text>
+<rect x="143.96296296296296" y="283.09260555555556" width="5.962962962962962" height="91.90739444444445" rx="4" fill="#d29922"/>
+<text x="146.94444444444446" y="276.09260555555556" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">292</text>
+<rect x="157.92592592592592" y="269.94474" width="5.962962962962962" height="105.05526" rx="4" fill="#3fb950"/>
+<text x="160.9074074074074" y="262.94474" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">334</text>
+<text x="146.94444444444446" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 0</text>
+<rect x="213.88888888888886" y="325.5246822222222" width="5.962962962962962" height="49.47531777777778" rx="4" fill="#58a6ff"/>
+<text x="216.87037037037032" y="318.5246822222222" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">157</text>
+<rect x="227.85185185185182" y="292.36997444444444" width="5.962962962962962" height="82.63002555555556" rx="4" fill="#d29922"/>
+<text x="230.83333333333331" y="285.36997444444444" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">263</text>
+<rect x="241.81481481481478" y="266.1443644444444" width="5.962962962962962" height="108.85563555555557" rx="4" fill="#3fb950"/>
+<text x="244.79629629629625" y="259.1443644444444" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">346</text>
+<text x="230.83333333333331" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 1</text>
+<rect x="297.77777777777777" y="277.3404733333333" width="5.962962962962962" height="97.65952666666666" rx="4" fill="#58a6ff"/>
+<text x="300.75925925925924" y="270.3404733333333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">311</text>
+<rect x="311.74074074074076" y="216.69357333333332" width="5.962962962962962" height="158.30642666666668" rx="4" fill="#d29922"/>
+<text x="314.72222222222223" y="209.69357333333332" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">503</text>
+<rect x="325.7037037037037" y="180.29725777777776" width="5.962962962962962" height="194.70274222222224" rx="4" fill="#3fb950"/>
+<text x="328.68518518518516" y="173.29725777777776" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">619</text>
+<text x="314.72222222222223" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 2</text>
+<rect x="381.66666666666663" y="271.54777777777775" width="5.962962962962962" height="103.45222222222223" rx="4" fill="#58a6ff"/>
+<text x="384.6481481481481" y="264.54777777777775" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">329</text>
+<rect x="395.62962962962956" y="205.25534222222225" width="5.962962962962962" height="169.74465777777775" rx="4" fill="#d29922"/>
+<text x="398.61111111111103" y="198.25534222222225" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">540</text>
+<rect x="409.59259259259255" y="163.50938333333332" width="5.962962962962962" height="211.49061666666668" rx="4" fill="#3fb950"/>
+<text x="412.574074074074" y="156.50938333333332" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">673</text>
+<text x="398.6111111111111" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 3</text>
+<rect x="465.55555555555554" y="267.89299" width="5.962962962962962" height="107.10700999999999" rx="4" fill="#58a6ff"/>
+<text x="468.537037037037" y="260.89299" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">341</text>
+<rect x="479.5185185185185" y="195.47580555555558" width="5.962962962962962" height="179.52419444444442" rx="4" fill="#d29922"/>
+<text x="482.49999999999994" y="188.47580555555558" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">571</text>
+<rect x="493.48148148148147" y="148.67609555555555" width="5.962962962962962" height="226.32390444444445" rx="4" fill="#3fb950"/>
+<text x="496.46296296296293" y="141.67609555555555" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">720</text>
+<text x="482.5" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 4</text>
+<rect x="549.4444444444445" y="268.4995533333333" width="5.962962962962962" height="106.50044666666668" rx="4" fill="#58a6ff"/>
+<text x="552.425925925926" y="261.4995533333333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">339</text>
+<rect x="563.4074074074074" y="187.82694444444445" width="5.962962962962962" height="187.17305555555555" rx="4" fill="#d29922"/>
+<text x="566.3888888888889" y="180.82694444444445" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">595</text>
+<rect x="577.3703703703704" y="134.45660333333333" width="5.962962962962962" height="240.54339666666667" rx="4" fill="#3fb950"/>
+<text x="580.351851851852" y="127.45660333333333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">765</text>
+<text x="566.3888888888889" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 5</text>
+<rect x="633.3333333333333" y="267.3153555555556" width="5.962962962962962" height="107.68464444444443" rx="4" fill="#58a6ff"/>
+<text x="636.3148148148148" y="260.3153555555556" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">342</text>
+<rect x="647.2962962962962" y="171.93963888888888" width="5.962962962962962" height="203.06036111111112" rx="4" fill="#d29922"/>
+<text x="650.2777777777777" y="164.93963888888888" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">646</text>
+<rect x="661.2592592592591" y="114.16550333333333" width="5.962962962962962" height="260.83449666666667" rx="4" fill="#3fb950"/>
+<text x="664.2407407407406" y="107.16550333333333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">830</text>
+<text x="650.2777777777777" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 6</text>
+<rect x="717.2222222222222" y="265.10072333333335" width="5.962962962962962" height="109.89927666666667" rx="4" fill="#58a6ff"/>
+<text x="720.2037037037037" y="258.10072333333335" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">350</text>
+<rect x="731.1851851851851" y="183.37755555555555" width="5.962962962962962" height="191.62244444444445" rx="4" fill="#d29922"/>
+<text x="734.1666666666666" y="176.37755555555555" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">609</text>
+<rect x="745.148148148148" y="137.74695" width="5.962962962962962" height="237.25305" rx="4" fill="#3fb950"/>
+<text x="748.1296296296296" y="130.74695" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">755</text>
+<text x="734.1666666666666" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 7</text>
+<rect x="801.1111111111111" y="257.2773455555556" width="5.962962962962962" height="117.72265444444443" rx="4" fill="#58a6ff"/>
+<text x="804.0925925925926" y="250.2773455555556" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">374</text>
+<rect x="815.074074074074" y="173.84328555555555" width="5.962962962962962" height="201.15671444444445" rx="4" fill="#d29922"/>
+<text x="818.0555555555555" y="166.84328555555555" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">640</text>
+<rect x="829.037037037037" y="130.53956888888888" width="5.962962962962962" height="244.46043111111112" rx="4" fill="#3fb950"/>
+<text x="832.0185185185185" y="123.53956888888888" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">777</text>
+<text x="818.0555555555555" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">spec 8</text>
+<rect x="105" y="58" width="12" height="12" rx="3" fill="#58a6ff"/>
+<text x="123" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">c=1</text>
+<rect x="148" y="58" width="12" height="12" rx="3" fill="#d29922"/>
+<text x="166" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">c=4</text>
+<rect x="191" y="58" width="12" height="12" rx="3" fill="#3fb950"/>
+<text x="209" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">c=8</text>
+<text x="105" y="446" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">spec 0/1 disables drafting. spec 6–8 are the useful range on this machine.</text>
+</svg>
