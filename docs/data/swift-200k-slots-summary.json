@@ -1,0 +1,22 @@
+{
+  "note": "Swift vs official NVFP4, 200K prompt, Basalt 0.7.3, spec6/dflash2/kv int8/ple-io ram/vision dynamic/reasoning off, 3 rounds each. Swift rows reconstructed from basalt_swift_200k_slots.log after the 5-slot rerun overwrote the JSON.",
+  "old_model": {
+    "file": "basalt-ctx1m-200k-slots.json",
+    "model": "Qwen4-35B-A3B-NVFP4.basalt",
+    "slots": {
+      "4": {"wall_s": 66.8, "ttft_ms": 16076, "prompt_tps": 12262, "aggregate_decode_tps": 116.2, "draft_accept": 0.670},
+      "5": {"wall_s": 82.7, "ttft_ms": 16137, "prompt_tps": 12394, "aggregate_decode_tps": 92.2, "draft_accept": 0.727},
+      "6": {"wall_s": 98.8, "ttft_ms": 16308, "prompt_tps": 12439, "aggregate_decode_tps": 97.9, "draft_accept": 0.721}
+    }
+  },
+  "swift_model": {
+    "file": "basalt_swift_200k_slots.log",
+    "model": "Swift-Qwen4-35B-A3B-NVFP4.basalt",
+    "slots": {
+      "4": {"wall_s": 67.2, "ttft_ms": 16510, "prompt_tps": 12196, "aggregate_decode_tps": 63.6, "draft_accept": 0.758, "rounds": [82.7, 40.9, 67.2]},
+      "5": {"wall_s": 84.3, "ttft_ms": 16465, "prompt_tps": 12158, "aggregate_decode_tps": 102.1, "draft_accept": 0.658, "rounds": [108.2, 100.6, 102.1]},
+      "6": {"wall_s": 101.7, "ttft_ms": 16559, "prompt_tps": 12094, "aggregate_decode_tps": 84.8, "draft_accept": 0.685, "rounds": [75.6, 82.3, 96.4]}
+    }
+  },
+  "vram_mib_after": 23304
+}
