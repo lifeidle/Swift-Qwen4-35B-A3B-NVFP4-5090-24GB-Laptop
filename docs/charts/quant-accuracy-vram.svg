@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" role="img" aria-label="Quantization trade-off — accuracy vs weights in memory (Unsloth published eval)"><rect width="860" height="480" fill="#ffffff"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#1f2328">Quantization trade-off — accuracy vs weights in memory (Unsloth published eval)</text>
+<text x="236" y="98" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-IQ1_S</text>
+<rect x="250" y="78" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="78" width="83.9999999999997" height="24" rx="5" fill="#8c959f"/>
+<text x="343.9999999999997" y="96" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#8c959f" text-anchor="start">89.6%</text>
+<text x="790" y="96" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">9.8 GB</text>
+<text x="236" y="150" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-IQ2_XS</text>
+<rect x="250" y="130" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="130" width="304.49999999999983" height="24" rx="5" fill="#8c959f"/>
+<text x="564.4999999999998" y="148" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#8c959f" text-anchor="start">93.8%</text>
+<text x="790" y="148" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">13.0 GB</text>
+<text x="236" y="202" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-IQ3_XXS</text>
+<rect x="250" y="182" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="182" width="356.99999999999983" height="24" rx="5" fill="#8c959f"/>
+<text x="616.9999999999998" y="200" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#8c959f" text-anchor="start">94.8%</text>
+<text x="790" y="200" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">17.2 GB</text>
+<text x="236" y="254" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="end">UD-IQ4_XS  ← chosen</text>
+<rect x="250" y="234" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="234" width="378.00000000000017" height="24" rx="5" fill="#1a7f37"/>
+<text x="638.0000000000002" y="252" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="start">95.2%</text>
+<text x="790" y="252" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">20.5 GB</text>
+<text x="236" y="306" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-Q4_K_XL</text>
+<rect x="250" y="286" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="286" width="367.5" height="24" rx="5" fill="#0969da"/>
+<text x="627.5" y="304" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#0969da" text-anchor="start">95.0%</text>
+<text x="790" y="304" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">24.7 GB</text>
+<text x="236" y="358" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-Q6_K</text>
+<rect x="250" y="338" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="338" width="383.24999999999983" height="24" rx="5" fill="#8c959f"/>
+<text x="643.2499999999998" y="356" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#8c959f" text-anchor="start">95.3%</text>
+<text x="790" y="356" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">29.2 GB</text>
+<text x="236" y="410" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">UD-Q8_K_XL</text>
+<rect x="250" y="390" width="420" height="24" rx="5" fill="#f0f3f6"/>
+<rect x="250" y="390" width="356.99999999999983" height="24" rx="5" fill="#8c959f"/>
+<text x="616.9999999999998" y="408" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#8c959f" text-anchor="start">94.8%</text>
+<text x="790" y="408" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="end">40.5 GB</text>
+<text x="790" y="72" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">weights in memory</text>
+<text x="250" y="455" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="start">BF16 reference = 95.3%. Engram table kept out of VRAM/RAM budget in the 'weights' column.</text>
+</svg>
