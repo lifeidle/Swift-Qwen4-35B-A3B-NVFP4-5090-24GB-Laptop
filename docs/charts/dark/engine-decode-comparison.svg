@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Decode speed by engine — same RTX 5090 Laptop 24GB, 32K context"><rect width="900" height="470" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Decode speed by engine — same RTX 5090 Laptop 24GB, 32K context</text>
+<line x1="105" y1="375.0" x2="860" y2="375.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="379.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">0</text>
+<line x1="105" y1="318.4" x2="860" y2="318.4" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="322.4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">72</text>
+<line x1="105" y1="261.8" x2="860" y2="261.8" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="265.8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">144</text>
+<line x1="105" y1="205.20000000000002" x2="860" y2="205.20000000000002" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="209.20000000000002" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">216</text>
+<line x1="105" y1="148.6" x2="860" y2="148.6" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="152.6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">288</text>
+<line x1="105" y1="92.0" x2="860" y2="92.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="96.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">360</text>
+<text x="26" y="233.5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">decode tok/s</text>
+<rect x="150.83333333333331" y="270.1327777777778" width="34" height="104.86722222222222" rx="4" fill="#58a6ff"/>
+<text x="167.83333333333331" y="263.1327777777778" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">133</text>
+<rect x="192.83333333333331" y="171.63305555555556" width="34" height="203.36694444444444" rx="4" fill="#3fb950"/>
+<text x="209.83333333333331" y="164.63305555555556" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">259</text>
+<rect x="234.83333333333331" y="104.57777777777778" width="34" height="270.4222222222222" rx="4" fill="#d29922"/>
+<text x="251.83333333333331" y="97.57777777777778" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">344</text>
+<rect x="276.8333333333333" y="291.75083333333333" width="34" height="83.24916666666667" rx="4" fill="#bc8cff"/>
+<text x="293.8333333333333" y="284.75083333333333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">106</text>
+<text x="230.83333333333331" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">reasoning_off</text>
+<rect x="402.5" y="258.1838888888889" width="34" height="116.8161111111111" rx="4" fill="#58a6ff"/>
+<text x="419.5" y="251.18388888888887" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">149</text>
+<rect x="444.5" y="168.8816666666667" width="34" height="206.1183333333333" rx="4" fill="#3fb950"/>
+<text x="461.5" y="161.8816666666667" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">262</text>
+<rect x="486.5" y="135.865" width="34" height="239.135" rx="4" fill="#d29922"/>
+<text x="503.5" y="128.865" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">304</text>
+<rect x="528.5" y="272.4125" width="34" height="102.58749999999999" rx="4" fill="#bc8cff"/>
+<text x="545.5" y="265.4125" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">130</text>
+<text x="482.5" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">reasoning_low</text>
+<rect x="654.1666666666666" y="251.34472222222223" width="34" height="123.65527777777778" rx="4" fill="#58a6ff"/>
+<text x="671.1666666666666" y="244.34472222222223" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">157</text>
+<rect x="696.1666666666666" y="166.68055555555554" width="34" height="208.31944444444446" rx="4" fill="#3fb950"/>
+<text x="713.1666666666666" y="159.68055555555554" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">265</text>
+<rect x="738.1666666666666" y="111.2597222222222" width="34" height="263.7402777777778" rx="4" fill="#d29922"/>
+<text x="755.1666666666666" y="104.2597222222222" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">336</text>
+<rect x="780.1666666666666" y="267.3027777777778" width="34" height="107.69722222222222" rx="4" fill="#bc8cff"/>
+<text x="797.1666666666666" y="260.3027777777778" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">137</text>
+<text x="734.1666666666666" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">reasoning_high</text>
+<rect x="105" y="58" width="12" height="12" rx="3" fill="#58a6ff"/>
+<text x="123" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">llama.cpp UD-IQ4_XS</text>
+<rect x="260" y="58" width="12" height="12" rx="3" fill="#3fb950"/>
+<text x="278" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Strata UD-IQ4_XS</text>
+<rect x="394" y="58" width="12" height="12" rx="3" fill="#d29922"/>
+<text x="412" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Basalt NVFP4</text>
+<rect x="500" y="58" width="12" height="12" rx="3" fill="#bc8cff"/>
+<text x="518" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Magnitude NVFP4</text>
+<text x="105" y="446" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">llama.cpp/Strata keep UD-IQ4_XS; Basalt/Magnitude use their own NVFP4 packs. Not a pure engine A/B.</text>
+</svg>
