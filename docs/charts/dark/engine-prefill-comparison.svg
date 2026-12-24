@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-label="Prompt processing by engine — RTX 5090 Laptop 24GB, 32K context"><rect width="900" height="470" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Prompt processing by engine — RTX 5090 Laptop 24GB, 32K context</text>
+<line x1="105" y1="375.0" x2="860" y2="375.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="379.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">0</text>
+<line x1="105" y1="318.4" x2="860" y2="318.4" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="322.4" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">3,200</text>
+<line x1="105" y1="261.8" x2="860" y2="261.8" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="265.8" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">6,400</text>
+<line x1="105" y1="205.20000000000002" x2="860" y2="205.20000000000002" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="209.20000000000002" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">9,600</text>
+<line x1="105" y1="148.6" x2="860" y2="148.6" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="152.6" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">12,800</text>
+<line x1="105" y1="92.0" x2="860" y2="92.0" stroke="#30363d" stroke-width="1"/>
+<text x="93" y="96.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="end">16,000</text>
+<text x="26" y="233.5" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">prefill tok/s</text>
+<rect x="130.0" y="315.0216875" width="28.6875" height="59.9783125" rx="4" fill="#58a6ff"/>
+<text x="144.34375" y="308.0216875" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">3,391</text>
+<rect x="166.6875" y="287.27" width="28.6875" height="87.73" rx="4" fill="#3fb950"/>
+<text x="181.03125" y="280.27" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">4,960</text>
+<rect x="203.375" y="223.78956250000002" width="28.6875" height="151.21043749999998" rx="4" fill="#d29922"/>
+<text x="217.71875" y="216.78956250000002" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">8,549</text>
+<rect x="240.0625" y="351.4579375" width="28.6875" height="23.5420625" rx="4" fill="#bc8cff"/>
+<text x="254.40625" y="344.4579375" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">1,331</text>
+<text x="199.375" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">2K tokens</text>
+<rect x="318.75" y="303.6663125" width="28.6875" height="71.33368750000001" rx="4" fill="#58a6ff"/>
+<text x="333.09375" y="296.6663125" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">4,033</text>
+<rect x="355.4375" y="274.1989375" width="28.6875" height="100.8010625" rx="4" fill="#3fb950"/>
+<text x="369.78125" y="267.1989375" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">5,699</text>
+<rect x="392.125" y="97.20012500000001" width="28.6875" height="277.799875" rx="4" fill="#d29922"/>
+<text x="406.46875" y="90.20012500000001" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">15,706</text>
+<rect x="428.8125" y="311.926375" width="28.6875" height="63.073625" rx="4" fill="#bc8cff"/>
+<text x="443.15625" y="304.926375" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">3,566</text>
+<text x="388.125" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">8K tokens</text>
+<rect x="507.5" y="304.09081249999997" width="28.6875" height="70.9091875" rx="4" fill="#58a6ff"/>
+<text x="521.84375" y="297.09081249999997" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">4,009</text>
+<rect x="544.1875" y="272.0764375" width="28.6875" height="102.9235625" rx="4" fill="#3fb950"/>
+<text x="558.53125" y="265.0764375" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">5,819</text>
+<rect x="580.875" y="96.66949999999997" width="28.6875" height="278.33050000000003" rx="4" fill="#d29922"/>
+<text x="595.21875" y="89.66949999999997" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">15,736</text>
+<rect x="617.5625" y="325.5634375" width="28.6875" height="49.4365625" rx="4" fill="#bc8cff"/>
+<text x="631.90625" y="318.5634375" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">2,795</text>
+<text x="576.875" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">16K tokens</text>
+<rect x="696.25" y="308.388875" width="28.6875" height="66.611125" rx="4" fill="#58a6ff"/>
+<text x="710.59375" y="301.388875" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#58a6ff" text-anchor="middle">3,766</text>
+<rect x="732.9375" y="270.183875" width="28.6875" height="104.816125" rx="4" fill="#3fb950"/>
+<text x="747.28125" y="263.183875" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#3fb950" text-anchor="middle">5,926</text>
+<rect x="769.625" y="97.9960625" width="28.6875" height="277.0039375" rx="4" fill="#d29922"/>
+<text x="783.96875" y="90.9960625" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#d29922" text-anchor="middle">15,661</text>
+<rect x="806.3125" y="343.480875" width="28.6875" height="31.519125" rx="4" fill="#bc8cff"/>
+<text x="820.65625" y="336.480875" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="10" font-weight="700" fill="#bc8cff" text-anchor="middle">1,782</text>
+<text x="765.625" y="399" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="middle">30K tokens</text>
+<rect x="105" y="58" width="12" height="12" rx="3" fill="#58a6ff"/>
+<text x="123" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">llama.cpp UD-IQ4_XS</text>
+<rect x="260" y="58" width="12" height="12" rx="3" fill="#3fb950"/>
+<text x="278" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Strata UD-IQ4_XS</text>
+<rect x="394" y="58" width="12" height="12" rx="3" fill="#d29922"/>
+<text x="412" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Basalt NVFP4</text>
+<rect x="500" y="58" width="12" height="12" rx="3" fill="#bc8cff"/>
+<text x="518" y="69" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#e6edf3" text-anchor="start">Magnitude NVFP4</text>
+<text x="105" y="446" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#8b949e" text-anchor="start">Basalt's NVFP4 pack has the fastest prompt path; Magnitude's official 14.7k tok/s was not reproduced here.</text>
+</svg>
